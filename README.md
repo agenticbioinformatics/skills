@@ -20,7 +20,7 @@ Claude Code skills and subagents for bioinformatics hackathon projects.
 git clone https://github.com/agenticbioinformatics/skills.git
 cd skills
 mkdir -p ~/.claude/skills ~/.claude/agents
-cp -r hackathon-* ~/.claude/skills/
+cp -r skills/* ~/.claude/skills/
 cp subagents/*.md ~/.claude/agents/
 ```
 
