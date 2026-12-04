@@ -7,6 +7,7 @@ Claude Code skills and subagents for bioinformatics hackathon projects.
 - **hackathon-brainstorm** - Turns a problem statement into a scoped pipeline plan.
 - **hackathon-firstprot** - Builds a first minimal end-to-end prototype.
 - **hackathon-cleanup** - Turns a messy hackathon repo into a clean, documented package.
+- **biodata-explore** - Writes a minimal script for a quick exploratory analysis of a biological dataset: short report and a simple figure.
 
 ## Subagents
 
